@@ -1,0 +1,29 @@
+! ============================================================
+! BLOCCO AI - GOOGLE & SERVIZI CORRELATI
+! Attivabile/disattivabile da AdGuard Home
+! ============================================================
+
+! --- Gemini / Bard ---
+||gemini.google.com^
+||bard.google.com^
+
+! --- API AI Google ---
+||generativelanguage.googleapis.com^
+||aiplatform.googleapis.com^
+||vertexai.googleapis.com^
+||ai.google.dev^
+
+! --- Endpoint meno noti ---
+||alkalimessages-pa.googleapis.com^
+||generativeai.google^
+||labs.google^
+
+! --- Possibili futuri endpoint ---
+||ai.google.com^
+||assistant.google.com^
+
+! ============================================================
+! NOTE:
+! - Funziona a livello DNS (rete intera)
+! - Non blocca elementi grafici (serve estensione browser)
+! ============================================================
